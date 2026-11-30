@@ -28,10 +28,10 @@
     "papaparse": "5.7.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@changesets/cli": "2.31.1",
     "@tsconfig/strictest": "2.0.9",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@types/papaparse": "5.5.2",
     "tsup": "8.5.1",
     "typescript": "5.9.3",
